@@ -1,0 +1,9 @@
+path: ./datasets
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names:
+  0: Car
+  1: Motorcycle
