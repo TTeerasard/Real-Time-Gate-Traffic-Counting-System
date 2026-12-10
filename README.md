@@ -23,4 +23,8 @@ Real-Time-Gate-Traffic-Counting-System/
 │   ├── gate1_finetuned.png
 │   ├── gate4_pretrained.png
 │   └── gate4_finetuned.png
+
 └── weights/
+
+└── weights/
+ 
